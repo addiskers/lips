@@ -18,11 +18,21 @@ deploys the live site.
 | `SiteJournal.dc.html` | Journal |
 | `SiteHelp.dc.html` | Help |
 | `SiteWaitlist.dc.html` | Waitlist |
+| `SiteCareers.dc.html` | Careers (general application) |
+| `SiteShipping.dc.html` | Shipping & returns |
+| `SitePrivacy.dc.html` | Privacy policy |
+| `SiteCookies.dc.html` | Cookie policy and cookie settings |
 | `assets/` | Images, fonts, the page runtime and React (do not edit the `.js` files) |
 
 Each page is plain HTML with inline styles: change text, links, colours and image
 `src` directly in the file. Interactive parts (shade finder, waitlist, shade picker)
 live in a `<script data-dc-script>` block inside the page that uses them.
+
+## Design source
+
+The pages are exported from the MOOA design canvas
+(https://claude.ai/artifact/DnrP5LQ3GhmqU7UaT8no68, page "Full site prototype").
+Change the design there, then re-export; or edit the HTML here directly for small text fixes.
 
 ## Run locally
 
@@ -47,4 +57,7 @@ deploying (for example a README edit), put `[skip netlify]` in the commit messag
 
 ## Known issues
 
+- Footer and Our story show "Your photo" and "[Your name]" until the founder photo and name are added.
+- Shipping, Privacy and Cookie pages contain [bracketed] details to fill in before launch.
+- The cookie banner appears on the home page only; nothing on the site sets analytics or marketing cookies yet.
 - The waitlist form shows a thank-you message but does not store emails anywhere yet.
