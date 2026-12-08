@@ -43,6 +43,14 @@ python -m http.server 8130
 
 Serve from this folder (asset paths start with `/assets/`).
 
+## Hosting
+
+Netlify (project `eclectic-froyo-347c11`) is paused while its credits are used up. The free
+alternative is GitHub Pages from this repo: `CNAME` holds the custom domain and `.nojekyll`
+stops GitHub from processing the files. GitHub Pages needs the repo to be public and DNS at
+Hostinger pointing at GitHub (A records 185.199.108.153, .109.153, .110.153, .111.153 and
+`www` CNAME `addiskers.github.io`). Email (MX, SPF) stays on Hostinger.
+
 ## Publish a change
 
 ```bash
