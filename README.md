@@ -28,6 +28,14 @@ Each page is plain HTML with inline styles: change text, links, colours and imag
 `src` directly in the file. Interactive parts (shade finder, waitlist, shade picker)
 live in a `<script data-dc-script>` block inside the page that uses them.
 
+## Phone layout
+
+Every page carries the same responsive CSS in its `<helmet><style>` (marked `/* phone layout */`)
+plus a `<details class="m-menu">` menu in the header. Under 1180px the header collapses to the
+menu button; under 760px sections stack, headings shrink and grids drop to one or two columns.
+Selectors match inline styles as the browser re-serialises them (for example `minmax(0px, 1fr)`),
+so match on short fragments such as `repeat(3,`.
+
 ## Design source
 
 The pages are exported from the MOOA design canvas

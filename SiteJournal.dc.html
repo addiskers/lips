@@ -3,6 +3,7 @@
 
 
 <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>MOOA · Journal</title>
 <script src="/assets/56d57737c916acbe.js"></script>
 </head>
@@ -185,14 +186,71 @@
 <style>
 body{margin:0;background:#33131B}
 a{color:inherit}a:hover{opacity:.8}
+/* phone layout */
+.m-menu{display:none}
+@media (max-width: 1180px){
+header{position:relative;padding:10px 16px !important;gap:12px !important}
+header > nav{display:none !important}
+header > div{gap:8px !important}
+header > div > a[href="SiteHelp.dc.html"]{display:none !important}
+header > div > a[href="SiteWaitlist.dc.html"]{min-height:40px !important;padding:0 16px !important;font-size:11px !important;letter-spacing:.12em !important}
+header > a{gap:10px !important}
+header > a img{width:42px !important;height:42px !important}
+header > a span{font-size:21px !important;letter-spacing:.24em !important}
+.m-menu{display:block}
+.m-menu > summary{list-style:none;display:flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:999px;color:#FFF4EC;cursor:pointer}
+.m-menu > summary::-webkit-details-marker{display:none}
+.m-menu .m-x{display:none}
+.m-menu[open] .m-x{display:block}
+.m-menu[open] .m-bars{display:none}
+.m-menu > nav{position:absolute;left:0;right:0;top:100%;z-index:60;display:flex;flex-direction:column;padding:8px 20px 28px;background:#4A1F2A;border-top:1px solid rgba(243,201,181,.35);box-shadow:0 28px 40px rgba(51,19,27,.35)}
+.m-menu > nav a{display:flex;align-items:center;min-height:56px;border-bottom:1px solid rgba(243,201,181,.2);color:#FFF4EC;text-decoration:none;font-family:'Cormorant Garamond',Georgia,serif;font-size:28px}
+.m-menu > nav a.m-cta{margin-top:20px;justify-content:center;border:1px solid #F3C9B5;border-radius:999px;min-height:52px;font-family:'Jost',system-ui,sans-serif;font-size:13px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;background:#F3C9B5;color:#33131B}
+}
+@media (max-width: 1024px){
+main > section, footer{padding-left:40px !important;padding-right:40px !important}
+}
+@media (max-width: 760px){
+.m-ann{padding:9px 16px !important;gap:8px !important;font-size:10px !important;letter-spacing:.14em !important;text-align:center}
+main > section, footer{padding-left:20px !important;padding-right:20px !important}
+main > section{padding-top:56px !important;padding-bottom:64px !important}
+main > section[style*="80px 0"]{padding-bottom:0 !important}
+footer{padding-top:56px !important}
+h1{font-size:clamp(42px,12.5vw,58px) !important;line-height:1 !important}
+h2{font-size:clamp(30px,8.6vw,40px) !important;line-height:1.08 !important}
+h3{font-size:clamp(24px,6.6vw,30px) !important}
+main blockquote{font-size:clamp(22px,6.4vw,28px) !important}
+main p[aria-hidden="true"]{font-size:72px !important}
+main [style*="gap: 96px"],main [style*="gap: 88px"],main [style*="gap: 72px"],main [style*="gap: 64px"],main [style*="gap: 48px"],main [style*="justify-content: space-between; align-items: flex-end; gap: 40px"]{flex-direction:column !important;align-items:stretch !important;gap:36px !important}
+main [style*="gap: 96px"] > *,main [style*="gap: 88px"] > *,main [style*="gap: 72px"] > *,main [style*="gap: 64px"] > *,main [style*="gap: 48px"] > *,main [style*="justify-content: space-between; align-items: flex-end; gap: 40px"] > *{flex:0 0 auto !important;width:100% !important;max-width:100% !important;box-sizing:border-box !important}
+main [style*="24px 24px 0"]{width:calc(100% - 24px) !important}
+main [style*="padding-bottom: 104px"],main [style*="padding-bottom: 96px"]{padding-bottom:0 !important}
+main [style*="repeat(3,"],main [style*="repeat(2,"]{grid-template-columns:minmax(0,1fr) !important;gap:24px !important}
+main [style*="repeat(4,"][style*="gap: 32px"],main [style*="repeat(4,"][style*="gap: 36px"]{grid-template-columns:repeat(2,minmax(0,1fr)) !important;gap:20px !important}
+main [style*="160px 1fr 1fr"]{grid-template-columns:56px minmax(0,1fr) !important;column-gap:16px !important;row-gap:8px !important;padding:28px 0 !important}
+main [style*="160px 1fr 1fr"] > span{font-size:56px !important}
+main [style*="160px 1fr 1fr"] > p{grid-column:2}
+main [role="group"],main [style*="display: flex; align-items: center; gap: 20px"]{flex-wrap:wrap !important}
+main div:has(> a[style*="border-radius: 999px"]),main div:has(> button[style*="border-radius: 999px"]){flex-wrap:wrap !important}
+main form{padding:24px !important;box-sizing:border-box !important}
+main [style*="repeat(4,"] p{overflow-wrap:anywhere}
+main a p[style*="font-size: 26px"]{font-size:21px !important}
+main button[aria-expanded]{font-size:22px !important;min-height:64px !important}
+nav[aria-label="On this page"]{display:none !important}
+footer > div > div:first-child{gap:36px 24px !important}
+footer figure{flex:1 1 100% !important;max-width:none !important}
+footer figure [data-picture-slot]{width:104px !important}
+footer > div > div:first-child > div{flex:1 1 40% !important}
+section[aria-label="Cookie choices"]{left:12px !important;right:12px !important;bottom:12px !important;width:auto !important;max-width:none !important;padding:20px !important}
+}
 </style>
 </helmet>
 <div style="font-family: 'Jost', system-ui, sans-serif; color: #33131B; background: #FFF4EC; overflow: hidden">
-<div style="background: #33131B; color: #F3C9B5; display: flex; align-items: center; justify-content: center; gap: 14px; padding: 12px 80px; font-size: 12px; font-weight: 500; letter-spacing: 0.22em; text-transform: uppercase"><svg aria-hidden="true" width="12" height="12" sc-camel-view-box="0 0 24 24" style="flex: none"><path fill="#F3C9B5" d="M12 0C12.8 8 16 11.2 24 12 16 12.8 12.8 16 12 24 11.2 16 8 12.8 0 12 8 11.2 11.2 8 12 0Z"></path></svg><span>MOOA Classic is coming. <a href="SiteWaitlist.dc.html" style="color: #F3C9B5">Join the waitlist</a></span><svg aria-hidden="true" width="12" height="12" sc-camel-view-box="0 0 24 24" style="flex: none"><path fill="#F3C9B5" d="M12 0C12.8 8 16 11.2 24 12 16 12.8 12.8 16 12 24 11.2 16 8 12.8 0 12 8 11.2 11.2 8 12 0Z"></path></svg></div>
+<div class="m-ann" style="background: #33131B; color: #F3C9B5; display: flex; align-items: center; justify-content: center; gap: 14px; padding: 12px 80px; font-size: 12px; font-weight: 500; letter-spacing: 0.22em; text-transform: uppercase"><svg aria-hidden="true" width="12" height="12" sc-camel-view-box="0 0 24 24" style="flex: none"><path fill="#F3C9B5" d="M12 0C12.8 8 16 11.2 24 12 16 12.8 12.8 16 12 24 11.2 16 8 12.8 0 12 8 11.2 11.2 8 12 0Z"></path></svg><span>MOOA Classic is coming. <a href="SiteWaitlist.dc.html" style="color: #F3C9B5">Join the waitlist</a></span><svg aria-hidden="true" width="12" height="12" sc-camel-view-box="0 0 24 24" style="flex: none"><path fill="#F3C9B5" d="M12 0C12.8 8 16 11.2 24 12 16 12.8 12.8 16 12 24 11.2 16 8 12.8 0 12 8 11.2 11.2 8 12 0Z"></path></svg></div>
 <header style="background: #4A1F2A; padding: 14px 80px; display: flex; align-items: center; justify-content: space-between; gap: 32px; border-bottom: 1px solid rgba(243, 201, 181, 0.35)">
 <a href="SiteHome.dc.html" aria-label="MOOA home" style="display: flex; align-items: center; gap: 12px; color: #FFF4EC; text-decoration: none"><img src="/assets/2ae68aab19bd7811.png" alt="" style="width: 52px; height: 52px; border-radius: 50%; object-fit: cover"><span style="font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 500; font-size: 26px; letter-spacing: 0.3em">MOOA</span></a>
 <nav aria-label="Main" style="display: flex; gap: 30px; font-size: 12px; font-weight: 500; letter-spacing: 0.2em; text-transform: uppercase"><a href="SiteClassic.dc.html" style="color: #FFF4EC; text-decoration: none; padding: 14px 0; border-bottom: 1px solid transparent">The Classic</a><a href="SiteShades.dc.html" style="color: #FFF4EC; text-decoration: none; padding: 14px 0; border-bottom: 1px solid transparent">Shades</a><a href="SiteFinder.dc.html" style="color: #FFF4EC; text-decoration: none; padding: 14px 0; border-bottom: 1px solid transparent">Shade finder</a><a href="SiteRitual.dc.html" style="color: #FFF4EC; text-decoration: none; padding: 14px 0; border-bottom: 1px solid transparent">The ritual</a><a href="SiteStory.dc.html" style="color: #FFF4EC; text-decoration: none; padding: 14px 0; border-bottom: 1px solid transparent">Our story</a><a href="SiteJournal.dc.html" aria-current="page" style="color: #F3C9B5; text-decoration: none; padding: 14px 0; border-bottom: 1px solid #F3C9B5">Journal</a></nav>
-<div style="display: flex; align-items: center; gap: 24px"><a href="SiteHelp.dc.html" style="color: #FFF4EC; font-size: 12px; font-weight: 500; letter-spacing: 0.2em; text-transform: uppercase; text-decoration: none; padding: 14px 0">Help</a><a href="SiteWaitlist.dc.html" style="display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 30px; border-radius: 999px; font-size: 13px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; text-decoration: none; box-sizing: border-box; min-height: 44px; padding: 0 22px; background: transparent; color: #F3C9B5; border: 1px solid #F3C9B5">Waitlist</a></div>
+<div style="display: flex; align-items: center; gap: 24px"><a href="SiteHelp.dc.html" style="color: #FFF4EC; font-size: 12px; font-weight: 500; letter-spacing: 0.2em; text-transform: uppercase; text-decoration: none; padding: 14px 0">Help</a><a href="SiteWaitlist.dc.html" style="display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 30px; border-radius: 999px; font-size: 13px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; text-decoration: none; box-sizing: border-box; min-height: 44px; padding: 0 22px; background: transparent; color: #F3C9B5; border: 1px solid #F3C9B5">Waitlist</a><details class="m-menu"><summary aria-label="Menu"><svg class="m-bars" aria-hidden="true" width="24" height="24" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M3 7h18M3 12h18M3 17h18"></path></svg><svg class="m-x" aria-hidden="true" width="24" height="24" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M5 5l14 14M19 5L5 19"></path></svg></summary><nav aria-label="Menu links"><a href="SiteClassic.dc.html">The Classic</a><a href="SiteShades.dc.html">Shades</a><a href="SiteFinder.dc.html">Shade finder</a><a href="SiteRitual.dc.html">The ritual</a><a href="SiteStory.dc.html">Our story</a><a href="SiteJournal.dc.html">Journal</a><a href="SiteHelp.dc.html">Help</a><a class="m-cta" href="SiteWaitlist.dc.html">Join the waitlist</a></nav></details></div>
 </header>
 <main>
 <section style="background: #FFF4EC; padding: 80px 80px 104px"><div style="max-width: 1240px; margin: 0 auto"><div style="display: flex; justify-content: space-between; align-items: flex-end; gap: 40px; margin-bottom: 56px"><div style="display: flex; flex-direction: column; gap: 18px"><p style="margin: 0; font-size: 12px; font-weight: 500; letter-spacing: 0.28em; text-transform: uppercase; color: #8E4A52">The Journal</p><h1 style="margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 500; font-size: 84px; line-height: 0.95; letter-spacing: -0.01em; color: #33131B">Shade guides, how-tos, <em>and the batch.</em></h1></div>
