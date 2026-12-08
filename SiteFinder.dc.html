@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en"><head><script>window.__resources = {"https://cdn.jsdelivr.net/npm/react@18.3.1/umd/react.production.min.js":"/assets/d949f1c3687aedad.js","https://cdn.jsdelivr.net/npm/react-dom@18.3.1/umd/react-dom.production.min.js":"/assets/35f4f974f4b2bcd4.js"};</script><style data-dc-design-system-vars="">@layer{:root{--cream:#fff4ec;--blush:#f4a7b9;--cherry:#c8324a;--berry:#7a1e3a;--cocoa:#3b2a2a;--gold:#d9b47a;--sw-bg:#fff4ec;--sw-ink:#3b2a2a;--sw-ink-soft:#7a1e3a;--sw-accent:#c8324a;--white:#ffffff;--scrim:#3b2a2a73;--shadow-card:0 24px 60px rgba(59, 42, 42, 0.25);--focus-ring:0 0 0 3px rgba(200, 50, 74, 0.18);--wl-overlay-pad:16px;--wl-card-pad-top:28px;--wl-card-pad:24px;--wl-field-gap:12px;--wl-input-pad-y:12px;--wl-input-pad-x:14px;--wl-submit-pad-y:14px;--wl-submit-pad-x:18px;--radius-card:20px;--radius-input:12px;--radius-pill:999px;--font-display:"Fraunces", Georgia, serif;--font-body:"Nunito Sans", system-ui, sans-serif;--text-wl__title:600 30px/1.1 var(--font-display);--text-wl__eyebrow:700 12px/1.4 var(--font-body);--text-wl__lead:400 15px/1.5 var(--font-body);--text-wl__label:700 13px/1.4 var(--font-body);--text-wl__input:400 16px/1.4 var(--font-body);--text-wl__submit:700 16px/1.4 var(--font-body);--text-wl__error:400 13px/1.4 var(--font-body);--text-sw-brand__name:700 1.1rem/1.4 var(--font-display);--text-sw-copy__eyebrow:700 0.8rem/1.4 var(--font-display);--text-sw-btn:600 0.95rem/1.4 var(--font-body);--text-sw-topcta:600 0.9rem/1.4 var(--font-body);--text-sw-nav__item:400 0.82rem/1.4 var(--font-body);--text-sw-copy__tags:600 0.82rem/1.4 var(--font-body);--text-sw-route__label:600 0.78rem/1.4 var(--font-body);--text-sw-hint:400 0.76rem/1.4 var(--font-body);}}</style>
+
+
+<meta charset="utf-8">
+<title>MOOA · Shade finder</title>
+<script src="/assets/56d57737c916acbe.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<style>/* cyrillic-ext */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: italic;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/cormorantgaramond/v21/co3smX5slCNuHLi8bLeY9MK7whWMhyjYrGFEsdtdc62E6zd5wDD-hdM8Efs.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: italic;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/cormorantgaramond/v21/co3smX5slCNuHLi8bLeY9MK7whWMhyjYrGFEsdtdc62E6zd5wDD-jNM8Efs.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: italic;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/cormorantgaramond/v21/co3smX5slCNuHLi8bLeY9MK7whWMhyjYrGFEsdtdc62E6zd5wDD-h9M8Efs.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: italic;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/cormorantgaramond/v21/co3smX5slCNuHLi8bLeY9MK7whWMhyjYrGFEsdtdc62E6zd5wDD-htM8Efs.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: italic;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/assets/4fb55a7a6d564d42.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/cormorantgaramond/v21/co3umX5slCNuHLi8bLeY9MK7whWMhyjypVO7abI26QOD_s06KnnOiss4.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/cormorantgaramond/v21/co3umX5slCNuHLi8bLeY9MK7whWMhyjypVO7abI26QOD_s06KnDOiss4.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/cormorantgaramond/v21/co3umX5slCNuHLi8bLeY9MK7whWMhyjypVO7abI26QOD_s06KnvOiss4.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/cormorantgaramond/v21/co3umX5slCNuHLi8bLeY9MK7whWMhyjypVO7abI26QOD_s06KnrOiss4.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/assets/8197bf53615ddc8c.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Jost';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/jost/v20/92zatBhPNqw73oDd4iYl.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Jost';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/jost/v20/92zatBhPNqw73ord4iYl.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Jost';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/assets/7726a5cd6f3c0e87.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Jost';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/jost/v20/92zatBhPNqw73oDd4iYl.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Jost';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/jost/v20/92zatBhPNqw73ord4iYl.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Jost';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/assets/7726a5cd6f3c0e87.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Jost';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/jost/v20/92zatBhPNqw73oDd4iYl.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Jost';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/jost/v20/92zatBhPNqw73ord4iYl.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Jost';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/assets/7726a5cd6f3c0e87.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+</style>
+<style>
+body{margin:0;background:#33131B}
+a{color:inherit}a:hover{opacity:.8}
+</style>
+</helmet>
+<div style="font-family: 'Jost', system-ui, sans-serif; color: #33131B; background: #FFF4EC; overflow: hidden">
+<div style="background: #33131B; color: #F3C9B5; display: flex; align-items: center; justify-content: center; gap: 14px; padding: 12px 80px; font-size: 12px; font-weight: 500; letter-spacing: 0.22em; text-transform: uppercase"><svg aria-hidden="true" width="12" height="12" sc-camel-view-box="0 0 24 24" style="flex: none"><path fill="#F3C9B5" d="M12 0C12.8 8 16 11.2 24 12 16 12.8 12.8 16 12 24 11.2 16 8 12.8 0 12 8 11.2 11.2 8 12 0Z"></path></svg><span>MOOA Classic is coming. <a href="SiteWaitlist.dc.html" style="color: #F3C9B5">Join the waitlist</a></span><svg aria-hidden="true" width="12" height="12" sc-camel-view-box="0 0 24 24" style="flex: none"><path fill="#F3C9B5" d="M12 0C12.8 8 16 11.2 24 12 16 12.8 12.8 16 12 24 11.2 16 8 12.8 0 12 8 11.2 11.2 8 12 0Z"></path></svg></div>
+<header style="background: #4A1F2A; padding: 14px 80px; display: flex; align-items: center; justify-content: space-between; gap: 32px; border-bottom: 1px solid rgba(243, 201, 181, 0.35)">
+<a href="SiteHome.dc.html" aria-label="MOOA home" style="display: flex; align-items: center; gap: 12px; color: #FFF4EC; text-decoration: none"><img src="/assets/2ae68aab19bd7811.png" alt="" style="width: 52px; height: 52px; border-radius: 50%; object-fit: cover"><span style="font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 500; font-size: 26px; letter-spacing: 0.3em">MOOA</span></a>
+<nav aria-label="Main" style="display: flex; gap: 30px; font-size: 12px; font-weight: 500; letter-spacing: 0.2em; text-transform: uppercase"><a href="SiteClassic.dc.html" style="color: #FFF4EC; text-decoration: none; padding: 14px 0; border-bottom: 1px solid transparent">The Classic</a><a href="SiteShades.dc.html" style="color: #FFF4EC; text-decoration: none; padding: 14px 0; border-bottom: 1px solid transparent">Shades</a><a href="SiteFinder.dc.html" aria-current="page" style="color: #F3C9B5; text-decoration: none; padding: 14px 0; border-bottom: 1px solid #F3C9B5">Shade finder</a><a href="SiteRitual.dc.html" style="color: #FFF4EC; text-decoration: none; padding: 14px 0; border-bottom: 1px solid transparent">The ritual</a><a href="SiteStory.dc.html" style="color: #FFF4EC; text-decoration: none; padding: 14px 0; border-bottom: 1px solid transparent">Our story</a><a href="SiteJournal.dc.html" style="color: #FFF4EC; text-decoration: none; padding: 14px 0; border-bottom: 1px solid transparent">Journal</a></nav>
+<div style="display: flex; align-items: center; gap: 24px"><a href="SiteHelp.dc.html" style="color: #FFF4EC; font-size: 12px; font-weight: 500; letter-spacing: 0.2em; text-transform: uppercase; text-decoration: none; padding: 14px 0">Help</a><a href="SiteWaitlist.dc.html" style="display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 30px; border-radius: 999px; font-size: 13px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; text-decoration: none; box-sizing: border-box; min-height: 44px; padding: 0 22px; background: transparent; color: #F3C9B5; border: 1px solid #F3C9B5">Waitlist</a></div>
+</header>
+<main>
+<section style="background: #8E4A52; padding: 88px 80px 104px; min-height: 620px; display: flex; flex-direction: column; align-items: center; gap: 40px">
+<div style="display: flex; align-items: center; gap: 14px"><svg aria-hidden="true" width="16" height="16" sc-camel-view-box="0 0 24 24" style="flex: none"><path fill="#F3C9B5" d="M12 0C12.8 8 16 11.2 24 12 16 12.8 12.8 16 12 24 11.2 16 8 12.8 0 12 8 11.2 11.2 8 12 0Z"></path></svg><p style="margin: 0; font-size: 12px; font-weight: 500; letter-spacing: 0.28em; text-transform: uppercase; color: #FFF4EC">Shade finder</p><svg aria-hidden="true" width="16" height="16" sc-camel-view-box="0 0 24 24" style="flex: none"><path fill="#F3C9B5" d="M12 0C12.8 8 16 11.2 24 12 16 12.8 12.8 16 12 24 11.2 16 8 12.8 0 12 8 11.2 11.2 8 12 0Z"></path></svg></div>
+<div aria-hidden="true" style="width: 320px; height: 4px; border-radius: 4px; background: rgba(255, 244, 236, 0.3)"><div style="height: 4px; border-radius: 4px; background: #F3C9B5; width: {{progress}}"></div></div>
+<sc-if value="{{q1}}" hint-placeholder-val="{{true}}"><div style="display: flex; flex-direction: column; align-items: center; gap: 28px; text-align: center"><p style="margin: 0; font-size: 12px; font-weight: 500; letter-spacing: 0.28em; text-transform: uppercase; color: #F3C9B5">Question 1 of 3</p><h2 style="margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 500; font-size: 60px; line-height: 1; color: #FFF4EC">What is your <em>undertone?</em></h2><p style="margin: 0; font-size: 17px; line-height: 1.65; color: #F6D9CC; max-width: 520px">Look at the veins on your wrist: greenish reads warm, bluish reads cool, a mix is neutral.</p><div role="group" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; width: 100%; max-width: 640px"><sc-for list="{{o1}}" as="o" hint-placeholder-count="4"><button type="button" sc-camel-on-click="{{o.pick}}" style="min-height: 72px; padding: 0 24px; border-radius: 20px; border: 1px solid #F3C9B5; background: transparent; color: #FFF4EC; font: inherit; font-size: 17px; text-align: left; cursor: pointer">{{o.label}}</button></sc-for></div></div></sc-if>
+<sc-if value="{{q2}}" hint-placeholder-val="{{false}}"><div style="display: flex; flex-direction: column; align-items: center; gap: 28px; text-align: center"><p style="margin: 0; font-size: 12px; font-weight: 500; letter-spacing: 0.28em; text-transform: uppercase; color: #F3C9B5">Question 2 of 3</p><h2 style="margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 500; font-size: 60px; line-height: 1; color: #FFF4EC">How bold <em>today?</em></h2><p style="margin: 0; font-size: 17px; line-height: 1.65; color: #F6D9CC; max-width: 520px">Pick the one that sounds like most of your days.</p><div role="group" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; width: 100%; max-width: 640px"><sc-for list="{{o2}}" as="o" hint-placeholder-count="4"><button type="button" sc-camel-on-click="{{o.pick}}" style="min-height: 72px; padding: 0 24px; border-radius: 20px; border: 1px solid #F3C9B5; background: transparent; color: #FFF4EC; font: inherit; font-size: 17px; text-align: left; cursor: pointer">{{o.label}}</button></sc-for></div></div></sc-if>
+<sc-if value="{{q3}}" hint-placeholder-val="{{false}}"><div style="display: flex; flex-direction: column; align-items: center; gap: 28px; text-align: center"><p style="margin: 0; font-size: 12px; font-weight: 500; letter-spacing: 0.28em; text-transform: uppercase; color: #F3C9B5">Question 3 of 3</p><h2 style="margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 500; font-size: 60px; line-height: 1; color: #FFF4EC">Where are you <em>wearing it?</em></h2><p style="margin: 0; font-size: 17px; line-height: 1.65; color: #F6D9CC; max-width: 520px">We will keep it in mind for the finish note.</p><div role="group" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; width: 100%; max-width: 640px"><sc-for list="{{o3}}" as="o" hint-placeholder-count="4"><button type="button" sc-camel-on-click="{{o.pick}}" style="min-height: 72px; padding: 0 24px; border-radius: 20px; border: 1px solid #F3C9B5; background: transparent; color: #FFF4EC; font: inherit; font-size: 17px; text-align: left; cursor: pointer">{{o.label}}</button></sc-for></div></div></sc-if>
+<sc-if value="{{done}}" hint-placeholder-val="{{false}}"><div style="display: flex; flex-direction: column; align-items: center; gap: 24px; text-align: center"><p style="margin: 0; font-size: 12px; font-weight: 500; letter-spacing: 0.28em; text-transform: uppercase; color: #F3C9B5">Your match</p><div style="width: 260px; height: 130px; border-radius: 24px; background: #FFF4EC; display: flex; align-items: center; justify-content: center"><svg role="img" aria-label="Your matched shade" width="200" height="94" sc-camel-view-box="0 0 180 84"><path fill="{{resColor}}" d="M6 52C14 22 52 6 96 8c38 2 70 12 78 30 6 16-14 32-52 38-44 6-88 4-108-6C8 64 3 60 6 52Z"></path></svg></div><h2 style="margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 500; font-size: 60px; line-height: 1; color: #FFF4EC">{{resFam}}</h2><p style="margin: 0; font-size: 17px; line-height: 1.65; color: #F6D9CC; max-width: 520px">[SHADE NAME] is your closest Classic shade. [One line on why it suits this undertone.]</p><div style="display: flex; gap: 16px"><a href="SiteClassic.dc.html" style="display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 30px; border-radius: 999px; font-size: 13px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; text-decoration: none; box-sizing: border-box; background: #F3C9B5; color: #33131B; border: 1px solid #F3C9B5">See the shade</a><button type="button" sc-camel-on-click="{{restart}}" style="display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 30px; border-radius: 999px; font-size: 13px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; text-decoration: none; box-sizing: border-box; background: transparent; color: #F3C9B5; border: 1px solid #F3C9B5; font-family: inherit; cursor: pointer">Start again</button></div></div></sc-if>
+</section>
+</main>
+<footer style="background: #33131B; padding: 72px 80px 28px"><div style="max-width: 1240px; margin: 0 auto; display: flex; flex-direction: column; gap: 48px">
+<div style="display: flex; justify-content: space-between; gap: 64px">
+<div style="display: flex; flex-direction: column; gap: 14px; max-width: 340px"><p aria-hidden="true" style="margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 500; font-size: 72px; line-height: 0.9; letter-spacing: 0.2em; color: #F3C9B5">MOOA</p><p style="margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-style: italic; font-size: 24px; color: #FFF4EC">Be your own MUA.</p></div>
+<div style="display: flex; flex-direction: column"><p style="margin: 0 0 10px; font-size: 12px; font-weight: 500; letter-spacing: 0.24em; text-transform: uppercase; color: #F3C9B5">Explore</p><a href="SiteClassic.dc.html" style="display: inline-flex; align-items: center; gap: 10px; min-height: 40px; color: #FFF4EC; font-size: 15px; text-decoration: none">The Classic</a><a href="SiteShades.dc.html" style="display: inline-flex; align-items: center; gap: 10px; min-height: 40px; color: #FFF4EC; font-size: 15px; text-decoration: none">Shades</a><a href="SiteFinder.dc.html" style="display: inline-flex; align-items: center; gap: 10px; min-height: 40px; color: #FFF4EC; font-size: 15px; text-decoration: none">Shade finder</a><a href="SiteRitual.dc.html" style="display: inline-flex; align-items: center; gap: 10px; min-height: 40px; color: #FFF4EC; font-size: 15px; text-decoration: none">The ritual</a></div>
+<div style="display: flex; flex-direction: column"><p style="margin: 0 0 10px; font-size: 12px; font-weight: 500; letter-spacing: 0.24em; text-transform: uppercase; color: #F3C9B5">Brand</p><a href="SiteStory.dc.html" style="display: inline-flex; align-items: center; gap: 10px; min-height: 40px; color: #FFF4EC; font-size: 15px; text-decoration: none">Our story</a><a href="SiteJournal.dc.html" style="display: inline-flex; align-items: center; gap: 10px; min-height: 40px; color: #FFF4EC; font-size: 15px; text-decoration: none">Journal</a><a href="SiteWaitlist.dc.html" style="display: inline-flex; align-items: center; gap: 10px; min-height: 40px; color: #FFF4EC; font-size: 15px; text-decoration: none">Join the waitlist</a></div>
+<div style="display: flex; flex-direction: column"><p style="margin: 0 0 10px; font-size: 12px; font-weight: 500; letter-spacing: 0.24em; text-transform: uppercase; color: #F3C9B5">Help</p><a href="SiteHelp.dc.html" style="display: inline-flex; align-items: center; gap: 10px; min-height: 40px; color: #FFF4EC; font-size: 15px; text-decoration: none">Questions</a><a href="SiteHelp.dc.html#contact" style="display: inline-flex; align-items: center; gap: 10px; min-height: 40px; color: #FFF4EC; font-size: 15px; text-decoration: none">Contact us</a><a href="SiteHelp.dc.html" style="display: inline-flex; align-items: center; gap: 10px; min-height: 40px; color: #FFF4EC; font-size: 15px; text-decoration: none">Shipping and returns</a></div>
+<div style="display: flex; flex-direction: column"><p style="margin: 0 0 10px; font-size: 12px; font-weight: 500; letter-spacing: 0.24em; text-transform: uppercase; color: #F3C9B5">Follow</p><a href="https://www.instagram.com/mooa_beyourownmua" style="display: inline-flex; align-items: center; gap: 10px; min-height: 40px; color: #FFF4EC; font-size: 15px; text-decoration: none"><svg aria-hidden="true" width="20" height="20" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.2" cy="6.8" r="0.6"></circle></svg>Instagram</a><a href="https://youtube.com/@mooabeautycare" style="display: inline-flex; align-items: center; gap: 10px; min-height: 40px; color: #FFF4EC; font-size: 15px; text-decoration: none"><svg aria-hidden="true" width="20" height="20" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><rect x="2.5" y="5.5" width="19" height="13" rx="4"></rect><path d="M10 9.5v5l4.5-2.5z"></path></svg>YouTube</a></div>
+</div>
+<p style="margin: 0; padding-top: 24px; border-top: 1px solid rgba(243, 201, 181, 0.35); font-size: 13px; color: #F6D9CC">© 2026 MOOA. All rights reserved.</p>
+</div></footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script="" data-props="{&quot;$preview&quot;:{&quot;width&quot;:1440,&quot;height&quot;:1500}}">
+class Component extends DCLogic {
+constructor(props) { super(props); this.state = { step: 0, tone: null, bold: null }; }
+renderVals() {
+const st = this.state || {}; const step = st.step || 0;
+const mk = (labels, key) => labels.map((l, i) => ({ label: l, pick: () => { const n = { step: step + 1 }; if (key) n[key] = i; this.setState(n); } }));
+let fam = 'Pinks', col = '#C97B7B';
+if (st.bold === 0) { fam = 'Nudes'; col = '#D9A08F'; }
+else if (st.bold === 2) { if (st.tone === 2) { fam = 'Berries'; col = '#9B2742'; } else { fam = 'Reds'; col = '#C8324A'; } }
+return { q1: step === 0, q2: step === 1, q3: step === 2, done: step >= 3, progress: Math.min(100, Math.round(step / 3 * 100)) + '%',
+o1: mk(['Warm','Neutral','Cool','Not sure'], 'tone'), o2: mk(['Barely there','Everyday colour','A statement'], 'bold'), o3: mk(['Work','A day out','An evening'], null),
+resFam: 'The ' + fam, resColor: col, restart: () => this.setState({ step: 0, tone: null, bold: null }) };
+}
+}
+</script>
+
+
+</body></html>
