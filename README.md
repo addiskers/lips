@@ -4,7 +4,19 @@ Static site for MOOA Classic lipstick. Hosted on Netlify (project `eclectic-froy
 domain mooabeauty.com). This repo is linked to that project: every push to `main`
 deploys the live site.
 
-## Files
+## Current site (New website)
+
+The home page (`index.html` = `NewHome.dc.html`) is the "New website" design from the canvas page
+of that name. Its pages: `NewHome`, `NewShop`, `NewProduct`, `NewFinder`, `NewRituals`, `NewStory`,
+`NewJournal`, `NewGifts`, `NewHelp`, `NewShipping`, plus the shop flow `ShopHome`, `ShopListing`,
+`ShopProduct`, `ShopBag`, `ShopCheckout`, `ShopConfirmed`, `ShopAccount`, and the policy pages
+`SiteCareers`, `SitePrivacy`, `SiteCookies`. The older `Site*` pages below are still published
+because the shop pages link to some of them.
+
+New pages keep their own Google Fonts `<link>` (more weights than the inlined fonts). Phone fixes
+are marked `/* phone header fit */` (New pages) and `/* shop phone layout */` (Shop pages).
+
+## Files (previous site)
 
 | File | Page |
 |---|---|
