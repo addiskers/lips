@@ -59,6 +59,8 @@ form[style*="width: 460px"] > *{flex:1 1 180px !important}
 @keyframes ann-roll{0%,30%{transform:translateY(0)}33.333%,63.333%{transform:translateY(-25%)}66.666%,96.666%{transform:translateY(-50%)}100%{transform:translateY(-75%)}}
 @media (prefers-reduced-motion: reduce){.ann-track{animation:none}}
 @media (max-width: 760px){div:has(> .ann-rot){padding:9px 12px !important;font-size:12px !important;letter-spacing:.04em !important}div:has(> .ann-rot) > svg{display:none}}
+/* thin top bar */
+div:has(> .ann-rot){padding-top:6px !important;padding-bottom:6px !important}
 </style>
 </helmet>
 <div style="font-family: 'Jost', system-ui, sans-serif; color: #33131B; background: #FFFFFF; overflow: hidden">
